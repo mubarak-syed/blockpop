@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Puzzle Games — 304 Brain-Training & Logic Puzzles</title>
+  <title>Block Pop — Calm 8×8 Puzzle Rounds</title>
   <meta
     name="description"
-    content="A free collection of 304 offline brain-training and logic puzzles across six cognitive areas, published by Certipeers."
+    content="Clear lines, chase high scores, and unwind with Block Pop. A minimalist 8×8 block puzzle game for Android by Certipeers."
   />
   <style>
     :root {
@@ -134,9 +134,9 @@
     }
 
     h1 {
-      font-size: clamp(32px, 6vw, 46px);
+      font-size: clamp(34px, 6.5vw, 50px);
       font-weight: 700;
-      line-height: 1.08;
+      line-height: 1.05;
       letter-spacing: -0.035em;
       margin: 0 0 18px;
     }
@@ -144,7 +144,7 @@
     .lead {
       font-size: 16px;
       color: var(--secondary);
-      max-width: 58ch;
+      max-width: 54ch;
       margin: 0 0 28px;
     }
 
@@ -158,7 +158,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 10px 18px;
+      padding: 11px 20px;
       border-radius: 9px;
       font-size: 14px;
       font-weight: 500;
@@ -182,28 +182,28 @@
       background: var(--subtle-bg);
     }
 
-    .stats {
+    .highlights {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 12px;
       margin-top: 36px;
     }
 
-    .stat {
+    .pill {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 16px 18px;
     }
 
-    .stat strong {
+    .pill strong {
       display: block;
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 2px;
     }
 
-    .stat span {
+    .pill span {
       font-size: 13px;
       color: var(--muted);
     }
@@ -233,10 +233,11 @@
 
     .section-copy {
       color: var(--secondary);
-      margin: 0 0 20px;
+      margin: 0 0 22px;
+      max-width: 58ch;
     }
 
-    .domains {
+    .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 12px;
@@ -246,7 +247,7 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 18px 20px;
+      padding: 20px;
     }
 
     .card h3 {
@@ -261,44 +262,54 @@
       color: var(--secondary);
     }
 
-    .two-col {
+    .modes {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
       gap: 12px;
     }
 
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.88em;
-      background: var(--subtle-bg);
-      color: var(--ink);
-      padding: 2px 6px;
-      border-radius: 5px;
+    .mode-row {
+      background: var(--surface);
       border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 20px;
+      align-items: baseline;
     }
 
-    pre {
-      margin: 12px 0 0;
-      padding: 14px 16px;
-      border-radius: 10px;
-      background: var(--subtle-bg);
+    .mode-row strong {
+      font-size: 15px;
+    }
+
+    .mode-row span {
+      font-size: 14px;
+      color: var(--secondary);
+    }
+
+    .cta-box {
+      background: var(--surface);
       border: 1px solid var(--border);
-      overflow-x: auto;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 13px;
-      line-height: 1.55;
-      color: var(--ink);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
     }
 
-    .note {
-      font-size: 13px;
-      color: var(--muted);
-      margin-top: 14px;
+    .cta-box h3 {
+      margin: 0 0 4px;
+      font-size: 18px;
+      letter-spacing: -0.02em;
     }
 
-    a.inline-link {
-      color: var(--ink);
-      text-underline-offset: 3px;
+    .cta-box p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--secondary);
     }
 
     footer {
@@ -310,10 +321,14 @@
       color: var(--muted);
     }
 
+    footer a {
+      color: var(--ink);
+      text-underline-offset: 3px;
+    }
+
     @media (max-width: 600px) {
-      .stats,
-      .domains,
-      .two-col {
+      .highlights,
+      .grid-2 {
         grid-template-columns: 1fr;
       }
 
@@ -329,112 +344,105 @@
     <header>
       <a class="brand" href="#">
         <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        <span>Puzzle Games</span>
+        <span>Block Pop</span>
       </a>
       <nav aria-label="Primary">
-        <a href="#areas">Areas</a>
-        <a href="#platforms">Platforms</a>
-        <a href="#build">Build</a>
+        <a href="#why">Why Play</a>
+        <a href="#modes">Game Modes</a>
+        <a href="#download">Play</a>
         <a href="privacy.html">Privacy</a>
       </nav>
     </header>
 
     <section class="hero">
-      <span class="eyebrow">Certipeers · Flutter Collection</span>
-      <h1>304 brain-training and logic puzzles. Offline by default.</h1>
+      <span class="eyebrow">Certipeers · Android Puzzle Game</span>
+      <h1>Fit the shapes. Clear the board. Chase one more run.</h1>
       <p class="lead">
-        A free puzzle suite built with Flutter across six cognitive areas. Play rounds locally, customize theme, language, font, and trial mode, and track your score at the end of every session.
+        Block Pop turns a classic 8×8 grid into a crisp, tactile ritual. No timers shouting at you, no accounts to register—just clean geometry, satisfying combos, and quiet focus.
       </p>
       <div class="actions">
-        <a class="btn btn-primary" href="#build">Run with Flutter</a>
-        <a class="btn btn-secondary" href="privacy.html">Privacy Policy</a>
+        <a class="btn btn-primary" href="#download">Get Block Pop</a>
+        <a class="btn btn-secondary" href="#modes">Explore modes</a>
       </div>
 
-      <div class="stats" aria-label="Key facts">
-        <div class="stat">
-          <strong>304</strong>
-          <span>Brain &amp; logic puzzles</span>
+      <div class="highlights" aria-label="Highlights">
+        <div class="pill">
+          <strong>Zero timers</strong>
+          <span>Think every move through</span>
         </div>
-        <div class="stat">
-          <strong>6</strong>
-          <span>Cognitive domains</span>
+        <div class="pill">
+          <strong>Instant resume</strong>
+          <span>Progress saved on device</span>
         </div>
-        <div class="stat">
-          <strong>GPL-3.0</strong>
-          <span>Open source license</span>
+        <div class="pill">
+          <strong>No sign-up</strong>
+          <span>Open and play in seconds</span>
         </div>
       </div>
     </section>
 
-    <section id="areas" class="block">
-      <h2><span class="num">01</span>Cognitive areas</h2>
+    <section id="why" class="block">
+      <h2><span class="num">01</span>Built for flow</h2>
       <p class="section-copy">
-        Every puzzle is structured around core mental skills and runs offline without requiring an account.
+        Most puzzle games drown you in popups and clutter. Block Pop keeps the spotlight on the board.
       </p>
-      <div class="domains">
+      <div class="grid-2">
         <div class="card">
-          <h3>Attention</h3>
-          <p>Focus drills and visual scanning rounds.</p>
+          <h3>Satisfying chain clears</h3>
+          <p>Stack rows and columns to trigger combo streaks that reward smart placement over frantic tapping.</p>
         </div>
         <div class="card">
-          <h3>Logic</h3>
-          <p>Deduction, grid constraints, and pattern rules.</p>
+          <h3>Tactile themes &amp; haptics</h3>
+          <p>Switch visual themes to match your mood and toggle subtle haptics or sound whenever you want silence.</p>
         </div>
         <div class="card">
-          <h3>Math</h3>
-          <p>Number relationships and mental arithmetic.</p>
+          <h3>Made for short breaks</h3>
+          <p>Drop in for a two-minute train ride or stay for a personal-best push—your board waits right where you left it.</p>
         </div>
         <div class="card">
-          <h3>Memory</h3>
-          <p>Recall sequences and short-term retention.</p>
-        </div>
-        <div class="card">
-          <h3>Spatial Awareness</h3>
-          <p>Layout reasoning, symmetry, and geometry.</p>
-        </div>
-        <div class="card">
-          <h3>Words</h3>
-          <p>Vocabulary, spelling, and verbal connections.</p>
+          <h3>Respectful by design</h3>
+          <p>No account walls, no contact scraping, and transparent ad privacy controls right from the menu.</p>
         </div>
       </div>
     </section>
 
-    <section id="platforms" class="block">
-      <h2><span class="num">02</span>Platforms &amp; ads</h2>
-      <div class="two-col">
-        <div class="card">
-          <h3>Cross-platform offline play</h3>
-          <p>
-            Available for Android, iOS, Linux, macOS, Windows, and Web. Adjust theme, language, font, and trial mode in Settings.
-          </p>
-        </div>
-        <div class="card">
-          <h3>Mobile advertising &amp; consent</h3>
-          <p>
-            On Android and iOS, Google AdMob serves a home banner and an interstitial after every third completed game (at least two minutes apart), with UMP consent before ads load.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="build" class="block">
-      <h2><span class="num">03</span>Install &amp; release build</h2>
+    <section id="modes" class="block">
+      <h2><span class="num">02</span>Ways to play</h2>
       <p class="section-copy">
-        Requires Flutter 3.50 or newer and your target platform SDK (Android SDK 36 for Android).
+        Whether you want a calm streak or a fresh target each morning, there is always a board ready.
       </p>
-      <pre><code>flutter pub get
-flutter run
+      <div class="modes">
+        <div class="mode-row">
+          <strong>Classic 8×8</strong>
+          <span>Pure high-score runs where every open corner matters.</span>
+        </div>
+        <div class="mode-row">
+          <strong>Adventure</strong>
+          <span>Level-by-level boards with boosters to rescue tight spots.</span>
+        </div>
+        <div class="mode-row">
+          <strong>Daily Challenge</strong>
+          <span>A fresh puzzle every day to keep your streak alive.</span>
+        </div>
+      </div>
+    </section>
 
-# Release APK (outputs to build/app/outputs/flutter-apk/app-release.apk)
-flutter build apk --release</code></pre>
-      <p class="note">
-        Before publishing mobile builds, replace test AdMob IDs in <code>AndroidManifest.xml</code>, <code>Info.plist</code>, and <code>lib/services/ad_config.dart</code>, and sign with your own keystore via <code>android/key.properties</code>.
-      </p>
+    <section id="download" class="block">
+      <div class="cta-box">
+        <div>
+          <h3>Ready for your next high score?</h3>
+          <p>Free on Android · Local saves · Ad-supported</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:ai6.syed@gmail.com?subject=Block%20Pop%20Android%20Access">Request Store Link</a>
+          <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+        </div>
+      </div>
     </section>
 
     <footer>
-      <span>Certipeers · <a class="inline-link" href="mailto:ai6.syed@gmail.com">ai6.syed@gmail.com</a></span>
-      <span><a class="inline-link" href="privacy.html">Privacy</a> · GPL-3.0</span>
+      <span>Certipeers · <a href="mailto:ai6.syed@gmail.com">ai6.syed@gmail.com</a></span>
+      <span><a href="privacy.html">Privacy Policy</a> · Block Pop</span>
     </footer>
   </main>
 </body>
