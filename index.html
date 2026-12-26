@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Block Pop — Calm 8×8 Puzzle Rounds</title>
+  <title>Block Pop — 8×8 Block Puzzle for Browser &amp; Android</title>
   <meta
     name="description"
-    content="Clear lines, chase high scores, and unwind with Block Pop. A minimalist 8×8 block puzzle game for Android by Certipeers."
+    content="Place pieces, chain line clears, crack ice, and chase streaks in Block Pop. Features 30 Adventure levels, Daily Challenges, 7-day login gifts, and 5 unlockable themes."
   />
   <style>
     :root {
@@ -144,7 +144,7 @@
     .lead {
       font-size: 16px;
       color: var(--secondary);
-      max-width: 54ch;
+      max-width: 56ch;
       margin: 0 0 28px;
     }
 
@@ -198,8 +198,8 @@
 
     .pill strong {
       display: block;
-      font-size: 15px;
-      font-weight: 600;
+      font-size: 16px;
+      font-weight: 700;
       margin-bottom: 2px;
     }
 
@@ -237,6 +237,30 @@
       max-width: 58ch;
     }
 
+    .modes {
+      display: grid;
+      gap: 12px;
+    }
+
+    .mode-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .mode-card h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .mode-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--secondary);
+    }
+
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -262,30 +286,20 @@
       color: var(--secondary);
     }
 
-    .modes {
-      display: grid;
-      gap: 12px;
-    }
-
-    .mode-row {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px 20px;
+    .themes {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px 20px;
-      align-items: baseline;
+      gap: 8px;
+      margin-top: 14px;
     }
 
-    .mode-row strong {
-      font-size: 15px;
-    }
-
-    .mode-row span {
-      font-size: 14px;
-      color: var(--secondary);
+    .theme-chip {
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--subtle-bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
     }
 
     .cta-box {
@@ -347,95 +361,111 @@
         <span>Block Pop</span>
       </a>
       <nav aria-label="Primary">
-        <a href="#why">Why Play</a>
-        <a href="#modes">Game Modes</a>
-        <a href="#download">Play</a>
+        <a href="#modes">Modes</a>
+        <a href="#rewards">Rewards &amp; Themes</a>
+        <a href="#controls">Controls</a>
         <a href="privacy.html">Privacy</a>
       </nav>
     </header>
 
     <section class="hero">
-      <span class="eyebrow">Certipeers · Android Puzzle Game</span>
-      <h1>Fit the shapes. Clear the board. Chase one more run.</h1>
+      <span class="eyebrow">Certipeers · Browser &amp; Android</span>
+      <h1>Snap shapes into place. Chain clears. Outsmart the 8×8 board.</h1>
       <p class="lead">
-        Block Pop turns a classic 8×8 grid into a crisp, tactile ritual. No timers shouting at you, no accounts to register—just clean geometry, satisfying combos, and quiet focus.
+        Block Pop is a crisp block puzzle built for back-to-back line clears, combo multipliers, and tight recoveries—with zero external audio or image bloat.
       </p>
       <div class="actions">
-        <a class="btn btn-primary" href="#download">Get Block Pop</a>
-        <a class="btn btn-secondary" href="#modes">Explore modes</a>
+        <a class="btn btn-primary" href="#modes">See Game Modes</a>
+        <a class="btn btn-secondary" href="#rewards">Themes &amp; Gifts</a>
       </div>
 
-      <div class="highlights" aria-label="Highlights">
+      <div class="highlights" aria-label="Game highlights">
         <div class="pill">
-          <strong>Zero timers</strong>
-          <span>Think every move through</span>
-        </div>
-        <div class="pill">
-          <strong>Instant resume</strong>
-          <span>Progress saved on device</span>
+          <strong>30 levels</strong>
+          <span>Hand-built Adventure boards</span>
         </div>
         <div class="pill">
-          <strong>No sign-up</strong>
-          <span>Open and play in seconds</span>
+          <strong>5 themes</strong>
+          <span>Classic Gloss to Neon Cyber</span>
         </div>
-      </div>
-    </section>
-
-    <section id="why" class="block">
-      <h2><span class="num">01</span>Built for flow</h2>
-      <p class="section-copy">
-        Most puzzle games drown you in popups and clutter. Block Pop keeps the spotlight on the board.
-      </p>
-      <div class="grid-2">
-        <div class="card">
-          <h3>Satisfying chain clears</h3>
-          <p>Stack rows and columns to trigger combo streaks that reward smart placement over frantic tapping.</p>
-        </div>
-        <div class="card">
-          <h3>Tactile themes &amp; haptics</h3>
-          <p>Switch visual themes to match your mood and toggle subtle haptics or sound whenever you want silence.</p>
-        </div>
-        <div class="card">
-          <h3>Made for short breaks</h3>
-          <p>Drop in for a two-minute train ride or stay for a personal-best push—your board waits right where you left it.</p>
-        </div>
-        <div class="card">
-          <h3>Respectful by design</h3>
-          <p>No account walls, no contact scraping, and transparent ad privacy controls right from the menu.</p>
+        <div class="pill">
+          <strong>7-day streak</strong>
+          <span>Coins, boosters &amp; rewards</span>
         </div>
       </div>
     </section>
 
     <section id="modes" class="block">
-      <h2><span class="num">02</span>Ways to play</h2>
+      <h2><span class="num">01</span>Three ways to play</h2>
       <p class="section-copy">
-        Whether you want a calm streak or a fresh target each morning, there is always a board ready.
+        Every mode runs on the same 8×8 board, whether you want an endless run or a specific puzzle goal.
       </p>
       <div class="modes">
-        <div class="mode-row">
-          <strong>Classic 8×8</strong>
-          <span>Pure high-score runs where every open corner matters.</span>
+        <div class="mode-card">
+          <h3>Classic Endless</h3>
+          <p>Open-ended runs where multi-line clears and back-to-back placements multiply your score. Every 1,000 points unlocks a 10-coin milestone bonus once per run.</p>
         </div>
-        <div class="mode-row">
-          <strong>Adventure</strong>
-          <span>Level-by-level boards with boosters to rescue tight spots.</span>
+        <div class="mode-card">
+          <h3>Adventure (30 Levels)</h3>
+          <p>Collect gems, shatter crates in one hit, and crack ice across two clears. Earn 1–3 stars per stage, unlock the next board, and collect first-clear coins from 40 to 120.</p>
         </div>
-        <div class="mode-row">
-          <strong>Daily Challenge</strong>
-          <span>A fresh puzzle every day to keep your streak alive.</span>
+        <div class="mode-card">
+          <h3>Daily Challenge</h3>
+          <p>One shared board per calendar day—hit 600 points and 2 gems, chase Bronze, Silver, or Gold trophies (up to 150 first-clear coins), and track missed days on the calendar.</p>
         </div>
       </div>
     </section>
 
-    <section id="download" class="block">
+    <section id="rewards" class="block">
+      <h2><span class="num">02</span>Boosters, daily gifts &amp; themes</h2>
+      <p class="section-copy">
+        Start with 100 coins, 1 Shuffle, and 1 Bomb. Keep your login streak going to unlock a Day 7 reward of 500 coins and the Neon Cyber theme.
+      </p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Rescue &amp; reroll tools</h3>
+          <p>Reroll your tray with Shuffle, detonate a 3×3 blast with Bomb, or revive once when no piece fits.</p>
+        </div>
+        <div class="card">
+          <h3>Daily gift multiplier</h3>
+          <p>Claim daily coins and boosters across a 7-day cycle, with optional 2× coin boosts on eligible rewards.</p>
+        </div>
+      </div>
+      <div class="themes" aria-label="Unlockable themes">
+        <span class="theme-chip">Classic Gloss · Free</span>
+        <span class="theme-chip">Wooden Zen · 250</span>
+        <span class="theme-chip">Candy Pop · 500</span>
+        <span class="theme-chip">Retro 8-Bit · 750</span>
+        <span class="theme-chip">Neon Cyber · 1,000</span>
+      </div>
+    </section>
+
+    <section id="controls" class="block">
+      <h2><span class="num">03</span>Touch or keyboard flow</h2>
+      <p class="section-copy">
+        Drag pieces straight onto the grid on mobile, or play fast with keyboard shortcuts on desktop.
+      </p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>In-round shortcuts</h3>
+          <p>Press 1, 2, or 3 to pick a piece, arrows to aim, Enter or Space to place, S to Shuffle, and B to arm Bomb.</p>
+        </div>
+        <div class="card">
+          <h3>Menu &amp; haptics</h3>
+          <p>Jump straight into Classic, Adventure, Daily, Themes, or Gifts with one key, and toggle Android haptics anytime.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
       <div class="cta-box">
         <div>
-          <h3>Ready for your next high score?</h3>
-          <p>Free on Android · Local saves · Ad-supported</p>
+          <h3>Ready to clear the board?</h3>
+          <p>Browser preview &amp; Android release · Local progress saves</p>
         </div>
         <div class="actions">
-          <a class="btn btn-primary" href="mailto:ai6.syed@gmail.com?subject=Block%20Pop%20Android%20Access">Request Store Link</a>
-          <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+          <a class="btn btn-primary" href="mailto:ai6.syed@gmail.com?subject=Block%20Pop%20Release%20Info">Get in Touch</a>
+          <a class="btn btn-secondary" href="privacy.html">Privacy Policy</a>
         </div>
       </div>
     </section>
